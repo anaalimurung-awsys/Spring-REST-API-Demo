@@ -22,6 +22,7 @@ public class StudentExceptionHandler {
      * @param e
      * @return
      */
+    @ExceptionHandler 
     public ResponseEntity<StudentErrorResponse> handlException(
         StudentNotFoundException e) {
 
