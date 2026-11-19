@@ -34,6 +34,11 @@ public class StudentExceptionHandler {
             return new ResponseEntity<>(err, HttpStatus.NOT_FOUND);
     }
 
+    /**
+     * Handles exception
+     * @param e
+     * @return
+     */
     @ExceptionHandler 
     public ResponseEntity<StudentErrorResponse> handlException(Exception e) {
         StudentErrorResponse err = new StudentErrorResponse();
@@ -45,6 +50,11 @@ public class StudentExceptionHandler {
         return new ResponseEntity<>(err, HttpStatus.BAD_REQUEST);
     }
 
+    /**
+     * Handles validation exception
+     * @param ex
+     * @return
+     */
     @ExceptionHandler (MethodArgumentNotValidException.class)
     public ResponseEntity<Map<String, String>> handleValidationExceptions(
         MethodArgumentNotValidException ex

@@ -39,7 +39,8 @@ public class StudentRestController {
      * @return
      */
     @PostMapping
-    public ResponseEntity<StudentDto> createStudents(@Valid @RequestBody StudentDto studDto) {
+    public ResponseEntity<StudentDto> createStudents(@Valid 
+                                @RequestBody StudentDto studDto) {
         StudentDto saved = studService.createStudent(studDto);
 
         return new ResponseEntity<>(saved, HttpStatus.CREATED);
